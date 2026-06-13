@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / scratch files
+*.mjs.map
+
+# Dev research/scrape files (not needed in production repo)
+account_docs.html
+get_accounts.html
+oauth_docs.html
+llms_content.txt
+fetch_account_docs.js
+fetch_docs.js
+fetch_get_accounts.js
+fetch_get_accounts.js
+read_llms.js
+scrape.py
+checker.js
+overlays.js
+convert.mjs
+deriv_proposal_stream.js
+
+# Agent workspace files
+.agents/
