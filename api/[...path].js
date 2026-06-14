@@ -11,6 +11,7 @@ const OAUTH_CLIENT_ID = process.env.VITE_DERIV_CLIENT_ID || process.env.DERIV_CL
 export default async function handler(req, res) {
   // Enable CORS for same-origin and Vercel preview deployments
   const ALLOWED_ORIGINS = [
+    'https://bynextrader.vercel.app',
     'https://bynex-trader-8728.vercel.app',
     'http://localhost:3000',
     'http://localhost:5173',
