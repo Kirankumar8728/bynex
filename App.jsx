@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef, Suspense, lazy } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AppView } from './types';
 import { getCurrencyConfig } from './constants';
 
@@ -2165,6 +2166,7 @@ const App = () => {
         </div>
       </div>
       }
+      <Analytics />
     </div>);
 
 };
